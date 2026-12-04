@@ -17,11 +17,11 @@ export default function Hero() {
   return (
     <section 
       id="home" 
-      className="relative min-h-[100dvh] mt-24 md:mt-10 md:mb-10 lg:mt-0 lg;mb-0 lg:ml-12 flex items-center justify-center bg-white dark:bg-[#030712] transition-colors duration-500 overflow-visible font-sans"
+      className="relative min-h-[100dvh] md:min-h-0 mt-24 md:mt-10 md:mb-4 lg:mt-0 lg:mb-0 lg:ml-12 flex items-center justify-center bg-white dark:bg-[#030712] transition-colors duration-500 overflow-visible font-sans"
     >
-      <div className="relative z-10 w-full max-w-[1400px] mx-auto min-h-[100dvh] grid grid-cols-1 md:grid-cols-10 gap-5 items-center md:mt-10 px-6 md:px-10 xl:px-20 overflow-visible">
+      <div className="relative z-10 w-full max-w-[1400px] mx-auto min-h-[100dvh] md:min-h-0 grid grid-cols-1 md:grid-cols-10 gap-5 items-center md:mt-10 px-6 md:px-10 xl:px-20 overflow-visible">
 
-        <div className="col-span-1 md:col-span-6 flex flex-col justify-center items-center md:items-start text-center md:text-left pb-12 md:pb-80 md:mt-10 md:ml-8 lg:mt-25 ">
+        <div className="col-span-1 md:col-span-6 flex flex-col justify-center items-center md:items-start text-center md:text-left pb-12 md:pb-28 lg:pb-28 xl:pb-16 md:mt-10 md:ml-8 lg:mt-14 xl:mt-24">
           
           <motion.div {...fadeUp(0)}>
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-violet-200 dark:border-violet-900/40 bg-violet-50 dark:bg-violet-950/40 text-violet-600 dark:text-violet-400 text-[11px] font-bold uppercase tracking-wider mb-7">
@@ -59,7 +59,7 @@ export default function Hero() {
           </motion.div>
 
           <motion.p 
-            className="text-sm lg:text-base px-5 md:px-0 text-slate-600 dark:text-slate-400 max-w-md leading-relaxed font-normal mb-9"
+            className="text-sm lg:text-base px-5 md:px-0 text-slate-600 dark:text-slate-400 max-w-md lg:max-w-lg leading-relaxed font-normal mb-9"
             {...fadeUp(0.27)}
           >
             {t('hero.summary')}
@@ -86,15 +86,11 @@ export default function Hero() {
           <img
             src={myPhoto}
             alt={t('hero.fullName')}
-           
-            className="block select-none mb-60 ml-35 md:ml-20 md:mb-60 md:mt-0 lg:mb-60 pointer-events-none w-auto h-full max-w-full scale-135 md:scale-[1.5] lg:scale-[1.3] md:w-full md:h-[70vh] md:max-h-[70vh] lg:h-[80vh] lg:max-h-[70vh] xl:h-[92vh] xl:max-h-[100vh] object-contain object-center md:object-bottom transition-all duration-500 cubic-bezier(0.22, 1, 0.36, 1) md:translate-y-2 md:hover:translate-y-20 lg:-translate-y-30 lg:hover:-translate-y-32 xl:-translate-y-65 xl:hover:-translate-y-18 filter 
+            className="block select-none mb-72 ml-35 md:ml-20 md:mb-28 md:mt-0 lg:mb-28 xl:mb-10 pointer-events-none w-auto h-full max-w-full scale-135 md:scale-[1.35] lg:scale-[1.22] xl:scale-[1.3] md:w-full md:h-[62vh] md:max-h-[480px] lg:h-[68vh] lg:max-h-[560px] xl:h-[92vh] xl:max-h-[100vh] object-contain object-center md:object-bottom transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] md:-translate-y-4 lg:-translate-y-4 xl:-translate-y-65 [mask-image:linear-gradient(to_bottom,black_80%,transparent_100%),linear-gradient(to_right,transparent_0%,black_6%)] [-webkit-mask-image:linear-gradient(to_bottom,black_80%,transparent_100%),linear-gradient(to_right,transparent_0%,black_6%)] [mask-composite:intersect] [-webkit-mask-composite:source-in] filter 
               drop-shadow-[0_8px_24px_rgba(124,58,237,0.15)] 
               md:drop-shadow-[0_-6px_20px_rgba(124,58,237,0.12)] 
               md:drop-shadow-[0_20px_55px_rgba(124,58,237,0.32)] 
-              md:drop-shadow-[0_44px_75px_rgba(80,20,180,0.22)]
-              md:hover:drop-shadow-[0_-8px_26px_rgba(124,58,237,0.18)]
-              md:hover:drop-shadow-[0_26px_65px_rgba(124,58,237,0.40)]
-              md:hover:drop-shadow-[0_52px_85px_rgba(80,20,180,0.28)]"
+              md:drop-shadow-[0_44px_75px_rgba(80,20,180,0.22)]"
             draggable="false"
           />
         </motion.div>
