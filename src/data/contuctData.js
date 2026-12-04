@@ -1,6 +1,5 @@
 export const CONTACT_INFO = {
-  email: 'zariifull.@gmail.com',
-  phone: '+996 700 485 718',
+  email: 'zariifull@gmail.com',
   github: 'https://github.com/zarifull',
   githubUsername: 'github.com/zarifull',
   linkedin: 'https://www.linkedin.com/in/zarina-momunbai-86a34a2b6/',

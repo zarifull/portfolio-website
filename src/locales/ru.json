@@ -103,7 +103,6 @@
   "contact": {
     "title": "Связаться со мной",
     "emailLabel": "Email",
-    "phoneLabel": "Телефон",
     "githubLabel": "GitHub",
     "nameLabel": "Имя",
     "namePlaceholder": "Ваше имя",
