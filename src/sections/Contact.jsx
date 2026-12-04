@@ -45,7 +45,6 @@ export default function Contact() {
           <div className="space-y-4 md:space-y-6">
             {[
               { icon: Mail, label: t('contact.emailLabel'), val: CONTACT_INFO.email, href: `mailto:${CONTACT_INFO.email}` },
-              { icon: Phone, label: t('contact.phoneLabel'), val: CONTACT_INFO.phone, href: `tel:${CONTACT_INFO.phone.replace(/\s/g, '')}` },
               { icon: Github, label: t('contact.githubLabel'), val: CONTACT_INFO.githubUsername, href: CONTACT_INFO.github }
             ].map((item, idx) => (
               <div key={idx} className="flex items-center gap-4 p-4 md:p-6 bg-white dark:bg-slate-900 rounded-xl md:rounded-2xl shadow-sm border border-gray-100 dark:border-slate-800 hover:border-violet-300 dark:hover:border-violet-700 transition-all">
