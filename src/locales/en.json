@@ -7,17 +7,16 @@
   },
   "hero": {
     "fullName": "Zarina Momunbai",
-    "role": "Frontend / Full-Stack Developer",
-    "location": "Kyrgyzstan",
-    "summary": "Results-driven Full-Stack Developer with over 2.5 years of experience architecting high-performance web applications using React, Next.js, and Node.js ecosystems. Specialized in engineering production-grade authentication workflows, complex state management systems, and multi-currency relational data architectures. Leverages a strong linguistic background to deliver exceptional documentation and cross-functional communication within international teams.",
+    "role": "Frontend Engineer",
+    "location": "Kyrgyzstan (UTC+6)",
+    "summary": "Frontend-focused Software Engineer with over 3 years of experience architecting high-performance, accessible web applications with React, Next.js, and TypeScript. I specialize in production-grade authentication workflows, complex client state management, and full-stack integrations with Supabase and Node.js. Leveraging a strong linguistic background, I deliver clear technical documentation and seamless asynchronous collaboration across international teams.",
     "cta": "View Projects",
     "availability": "Available for new opportunities"
   },
   "about": {
     "title": "Who I Am",
     "subtitle": "A Human-Centered Approach to Development",
-    "intro": "I'm a purpose-driven frontend developer who believes that technology should first serve people, not just systems.",
-    "philosophy": {
+    "intro": "I'm a purpose-driven frontend engineer who believes that technology should first serve people, not just systems.",    "philosophy": {
       "title": "What I Care About",
       "items": [
         {
@@ -151,7 +150,7 @@
         "title": "🚀 React Labs",
         "description": "A multi-page engineering workspace comprising specialized mini-applications designed to solve core architectural challenges including memoized search/sort data processing, debounced API streaming, custom responsive layering, and complex persistent state management with Zustand.",
         "type": "Frontend",
-        "tags": ["React19", "ReactRouter7", "Zustand5", "TypeScript", "Vitest", "Vite7"]
+        "tags": ["React 19", "React Router 7", "Zustand 5", "TypeScript", "Vitest", "Vite 7"]
       },
       {
         "title": "💻 Portfolio Website (ZARI.DEV)",

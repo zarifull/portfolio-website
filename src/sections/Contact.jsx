@@ -64,8 +64,9 @@ export default function Contact() {
 
           <form ref={form} onSubmit={handleSubmit} className="space-y-4 md:space-y-5 bg-white dark:bg-slate-900 p-6 md:p-8 rounded-xl md:rounded-2xl shadow-sm border border-gray-100 dark:border-slate-800">
             <div>
-              <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">{t('contact.nameLabel')}</label>
+              <label htmlFor="contact-name" className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">{t('contact.nameLabel')}</label>
               <input
+                id="contact-name"
                 name="from_name" 
                 required
                 type="text"
@@ -77,8 +78,9 @@ export default function Contact() {
             </div>
 
             <div>
-              <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">{t('contact.emailLabel')}</label>
+              <label htmlFor="contact-email" className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">{t('contact.emailLabel')}</label>
               <input
+                id="contact-email"
                 name="from_email" 
                 required
                 type="email"
@@ -90,8 +92,9 @@ export default function Contact() {
             </div>
 
             <div>
-              <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">{t('contact.messageLabel')}</label>
+              <label htmlFor="contact-message" className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">{t('contact.messageLabel')}</label>
               <textarea
+                id="contact-message"
                 name="message" 
                 required
                 rows={4}
